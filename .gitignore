@@ -1,8 +1,8 @@
 # Ignore everything
 *
 
-# Except the novel parts
-!part-*.md
+# Except the revised manuscript
+!grey-eyed-man-revised.md
 
 # And the gitignore itself
 !.gitignore
