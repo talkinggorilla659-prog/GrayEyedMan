@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Except the novel parts
+!part-*.md
+
+# And the gitignore itself
+!.gitignore
